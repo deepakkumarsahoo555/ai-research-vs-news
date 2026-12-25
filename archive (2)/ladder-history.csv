@@ -1,0 +1,155 @@
+year,rung,label,papers_naming_rung,pct_of_ai_papers,ai_papers,unmatched_pct
+2013,A0,"Silicon and energy",2,0.06,3237,94.9
+2013,A1,"Numbers and code",9,0.28,3237,94.9
+2013,A2,"Parts of a mind",2,0.06,3237,94.9
+2013,A3,"One mind",1,0.03,3237,94.9
+2013,A4,"A mind growing",18,0.56,3237,94.9
+2013,A5,"A mind in a world",23,0.71,3237,94.9
+2013,A6,"A mind with a person",47,1.45,3237,94.9
+2013,A7,"Many minds",23,0.71,3237,94.9
+2013,A8,"Minds in institutions",0,0,3237,94.9
+2013,A9,"Society and states",10,0.31,3237,94.9
+2013,A10,"Machines making machines",32,0.99,3237,94.9
+2014,A0,"Silicon and energy",7,0.23,3004,93.74
+2014,A1,"Numbers and code",14,0.47,3004,93.74
+2014,A2,"Parts of a mind",3,0.1,3004,93.74
+2014,A3,"One mind",0,0,3004,93.74
+2014,A4,"A mind growing",21,0.7,3004,93.74
+2014,A5,"A mind in a world",11,0.37,3004,93.74
+2014,A6,"A mind with a person",63,2.1,3004,93.74
+2014,A7,"Many minds",35,1.17,3004,93.74
+2014,A8,"Minds in institutions",1,0.03,3004,93.74
+2014,A9,"Society and states",5,0.17,3004,93.74
+2014,A10,"Machines making machines",30,1,3004,93.74
+2015,A0,"Silicon and energy",17,0.44,3839,93.38
+2015,A1,"Numbers and code",18,0.47,3839,93.38
+2015,A2,"Parts of a mind",3,0.08,3839,93.38
+2015,A3,"One mind",1,0.03,3839,93.38
+2015,A4,"A mind growing",40,1.04,3839,93.38
+2015,A5,"A mind in a world",31,0.81,3839,93.38
+2015,A6,"A mind with a person",72,1.88,3839,93.38
+2015,A7,"Many minds",19,0.49,3839,93.38
+2015,A8,"Minds in institutions",1,0.03,3839,93.38
+2015,A9,"Society and states",11,0.29,3839,93.38
+2015,A10,"Machines making machines",46,1.2,3839,93.38
+2016,A0,"Silicon and energy",38,0.62,6086,91.67
+2016,A1,"Numbers and code",47,0.77,6086,91.67
+2016,A2,"Parts of a mind",8,0.13,6086,91.67
+2016,A3,"One mind",7,0.12,6086,91.67
+2016,A4,"A mind growing",77,1.27,6086,91.67
+2016,A5,"A mind in a world",50,0.82,6086,91.67
+2016,A6,"A mind with a person",179,2.94,6086,91.67
+2016,A7,"Many minds",40,0.66,6086,91.67
+2016,A8,"Minds in institutions",2,0.03,6086,91.67
+2016,A9,"Society and states",21,0.35,6086,91.67
+2016,A10,"Machines making machines",65,1.07,6086,91.67
+2017,A0,"Silicon and energy",46,0.52,8830,90.55
+2017,A1,"Numbers and code",72,0.82,8830,90.55
+2017,A2,"Parts of a mind",16,0.18,8830,90.55
+2017,A3,"One mind",6,0.07,8830,90.55
+2017,A4,"A mind growing",135,1.53,8830,90.55
+2017,A5,"A mind in a world",91,1.03,8830,90.55
+2017,A6,"A mind with a person",280,3.17,8830,90.55
+2017,A7,"Many minds",77,0.87,8830,90.55
+2017,A8,"Minds in institutions",2,0.02,8830,90.55
+2017,A9,"Society and states",51,0.58,8830,90.55
+2017,A10,"Machines making machines",105,1.19,8830,90.55
+2018,A0,"Silicon and energy",129,0.84,15381,89.09
+2018,A1,"Numbers and code",177,1.15,15381,89.09
+2018,A2,"Parts of a mind",32,0.21,15381,89.09
+2018,A3,"One mind",17,0.11,15381,89.09
+2018,A4,"A mind growing",293,1.9,15381,89.09
+2018,A5,"A mind in a world",163,1.06,15381,89.09
+2018,A6,"A mind with a person",506,3.29,15381,89.09
+2018,A7,"Many minds",124,0.81,15381,89.09
+2018,A8,"Minds in institutions",8,0.05,15381,89.09
+2018,A9,"Society and states",105,0.68,15381,89.09
+2018,A10,"Machines making machines",222,1.44,15381,89.09
+2019,A0,"Silicon and energy",200,0.81,24544,86.47
+2019,A1,"Numbers and code",339,1.38,24544,86.47
+2019,A2,"Parts of a mind",83,0.34,24544,86.47
+2019,A3,"One mind",37,0.15,24544,86.47
+2019,A4,"A mind growing",855,3.48,24544,86.47
+2019,A5,"A mind in a world",325,1.32,24544,86.47
+2019,A6,"A mind with a person",804,3.28,24544,86.47
+2019,A7,"Many minds",278,1.13,24544,86.47
+2019,A8,"Minds in institutions",5,0.02,24544,86.47
+2019,A9,"Society and states",174,0.71,24544,86.47
+2019,A10,"Machines making machines",452,1.84,24544,86.47
+2020,A0,"Silicon and energy",311,0.93,33566,84.71
+2020,A1,"Numbers and code",492,1.47,33566,84.71
+2020,A2,"Parts of a mind",97,0.29,33566,84.71
+2020,A3,"One mind",59,0.18,33566,84.71
+2020,A4,"A mind growing",1583,4.72,33566,84.71
+2020,A5,"A mind in a world",455,1.36,33566,84.71
+2020,A6,"A mind with a person",1091,3.25,33566,84.71
+2020,A7,"Many minds",423,1.26,33566,84.71
+2020,A8,"Minds in institutions",26,0.08,33566,84.71
+2020,A9,"Society and states",351,1.05,33566,84.71
+2020,A10,"Machines making machines",636,1.89,33566,84.71
+2021,A0,"Silicon and energy",358,0.96,37161,82.64
+2021,A1,"Numbers and code",512,1.38,37161,82.64
+2021,A2,"Parts of a mind",110,0.3,37161,82.64
+2021,A3,"One mind",110,0.3,37161,82.64
+2021,A4,"A mind growing",2305,6.2,37161,82.64
+2021,A5,"A mind in a world",586,1.58,37161,82.64
+2021,A6,"A mind with a person",1250,3.36,37161,82.64
+2021,A7,"Many minds",528,1.42,37161,82.64
+2021,A8,"Minds in institutions",19,0.05,37161,82.64
+2021,A9,"Society and states",413,1.11,37161,82.64
+2021,A10,"Machines making machines",727,1.96,37161,82.64
+2022,A0,"Silicon and energy",408,1.01,40536,81.26
+2022,A1,"Numbers and code",582,1.44,40536,81.26
+2022,A2,"Parts of a mind",108,0.27,40536,81.26
+2022,A3,"One mind",206,0.51,40536,81.26
+2022,A4,"A mind growing",2948,7.27,40536,81.26
+2022,A5,"A mind in a world",708,1.75,40536,81.26
+2022,A6,"A mind with a person",1465,3.61,40536,81.26
+2022,A7,"Many minds",537,1.32,40536,81.26
+2022,A8,"Minds in institutions",26,0.06,40536,81.26
+2022,A9,"Society and states",456,1.12,40536,81.26
+2022,A10,"Machines making machines",772,1.9,40536,81.26
+2023,A0,"Silicon and energy",489,0.96,51037,76.81
+2023,A1,"Numbers and code",679,1.33,51037,76.81
+2023,A2,"Parts of a mind",169,0.33,51037,76.81
+2023,A3,"One mind",1082,2.12,51037,76.81
+2023,A4,"A mind growing",4971,9.74,51037,76.81
+2023,A5,"A mind in a world",1091,2.14,51037,76.81
+2023,A6,"A mind with a person",2217,4.34,51037,76.81
+2023,A7,"Many minds",737,1.44,51037,76.81
+2023,A8,"Minds in institutions",49,0.1,51037,76.81
+2023,A9,"Society and states",724,1.42,51037,76.81
+2023,A10,"Machines making machines",960,1.88,51037,76.81
+2024,A0,"Silicon and energy",634,0.94,67322,70.98
+2024,A1,"Numbers and code",1421,2.11,67322,70.98
+2024,A2,"Parts of a mind",409,0.61,67322,70.98
+2024,A3,"One mind",2632,3.91,67322,70.98
+2024,A4,"A mind growing",8826,13.11,67322,70.98
+2024,A5,"A mind in a world",1682,2.5,67322,70.98
+2024,A6,"A mind with a person",3016,4.48,67322,70.98
+2024,A7,"Many minds",1124,1.67,67322,70.98
+2024,A8,"Minds in institutions",77,0.11,67322,70.98
+2024,A9,"Society and states",1080,1.6,67322,70.98
+2024,A10,"Machines making machines",1514,2.25,67322,70.98
+2025,A0,"Silicon and energy",861,1.02,84314,65.75
+2025,A1,"Numbers and code",2161,2.56,84314,65.75
+2025,A2,"Parts of a mind",904,1.07,84314,65.75
+2025,A3,"One mind",4751,5.63,84314,65.75
+2025,A4,"A mind growing",12257,14.54,84314,65.75
+2025,A5,"A mind in a world",2778,3.29,84314,65.75
+2025,A6,"A mind with a person",4123,4.89,84314,65.75
+2025,A7,"Many minds",2799,3.32,84314,65.75
+2025,A8,"Minds in institutions",145,0.17,84314,65.75
+2025,A9,"Society and states",1616,1.92,84314,65.75
+2025,A10,"Machines making machines",1996,2.37,84314,65.75
+2026,A0,"Silicon and energy",840,0.71,117852,64.87
+2026,A1,"Numbers and code",4222,3.58,117852,64.87
+2026,A2,"Parts of a mind",1572,1.33,117852,64.87
+2026,A3,"One mind",5054,4.29,117852,64.87
+2026,A4,"A mind growing",17049,14.47,117852,64.87
+2026,A5,"A mind in a world",6173,5.24,117852,64.87
+2026,A6,"A mind with a person",4943,4.19,117852,64.87
+2026,A7,"Many minds",4289,3.64,117852,64.87
+2026,A8,"Minds in institutions",147,0.12,117852,64.87
+2026,A9,"Society and states",2124,1.8,117852,64.87
+2026,A10,"Machines making machines",2636,2.24,117852,64.87

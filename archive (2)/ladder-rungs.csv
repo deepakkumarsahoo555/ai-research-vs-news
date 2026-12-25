@@ -1,0 +1,12 @@
+rung,label,about,echoes
+A0,"Silicon and energy","the physical machine: chips, data centres, power, cooling","E1–E3 · matter and energy"
+A1,"Numbers and code","the arithmetic of a model: quantisation, kernels, caches, compilers, faster decoding","E3 · chemistry of the machine"
+A2,"Parts of a mind","what happens inside: neurons, attention heads, circuits, features, interpretability","E5 · cells"
+A3,"One mind","a model as a whole: what it can do, how it reasons, where it fails","E6/E8 · an organism, a mind"
+A4,"A mind growing","how a model learns and scales: pretraining, reinforcement learning, scaling laws, fine-tuning","E6 · development"
+A5,"A mind in a world","a model that acts: agents, tools, robots, cars, world models","E7 · an organism in its environment"
+A6,"A mind with a person","one model meeting people: assistants, companions, persuasion, trust","E8 · minds meeting"
+A7,"Many minds","models with models: multi-agent systems, debate, swarms, markets of bots","E9 · a group, a culture"
+A8,"Minds in institutions","AI inside firms and markets: jobs, productivity, deployment, money","E10 · institutions and economies"
+A9,"Society and states","AI and the rules of the many: law, policy, elections, culture, geopolitics","E12–E13 · states and civilisations"
+A10,"Machines making machines","the loop: AI improving AI, automated research, models training models","the loop · the top acting on the bottom"
